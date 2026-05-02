@@ -1,0 +1,87 @@
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  margin: 0;
+}
+
+/* Skip link */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: black;
+  color: white;
+  padding: 8px;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* Header */
+header {
+  background-color: lightblue;
+}
+
+/* Nav */
+nav {
+  display: inline-block;
+  width: 80%;
+}
+
+/* nav image (descendant selector requirement) */
+nav img {
+  width: 10%;
+}
+
+/* NAV LIST (commented out per instructions) */
+/*
+li {
+  display: inline-block;
+  width: 120px;
+}
+*/
+
+/* Main */
+main {
+  background-color: #f4f4f4;
+}
+
+/* Footer */
+footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  color: #222;
+}
+
+/* Paragraphs */
+p {
+  line-height: 1.6;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: space-around;
+  align-items: center;
+  row-gap: 20px;
+}
+
+/* images inside grid only */
+.grid img {
+  width: 100%;
+}
+
+/* FLEX */
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
